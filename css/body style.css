@@ -1,0 +1,783 @@
+.bannervideo {
+	position: relative;
+	top: -425px;
+	left: 6px;
+}
+
+.aboutustp {
+  position: absolute;
+  top: 390px;
+  text-align: center;
+  
+}
+
+.aboutustpcontent {
+  position: absolute;
+  top: 425px;
+  left: 65px;
+  color: #FFFFFF;
+  font-family: 'Poppins';
+}
+
+body {
+	background-color: #FFFFFF;
+}
+
+.aboutustpparagraph1 {
+  position: absolute;
+  top: 520px;
+  left: 65px;
+  color: #000000;
+  font-family: 'Poppins';
+  z-index:1;
+  max-width: 550px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.aboutustpparagraph2 {
+  position: absolute;
+  top: 755px;
+  left: 65px;
+  color: #000000;
+  font-family: 'Poppins';
+  z-index:1;
+  max-width: 550px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.coursesbg {
+  position: relative;
+  top: 680px;
+  text-align: center;
+}
+
+.offeredcitc {
+  position: absolute;
+  top: 1100px;
+  left: 230px;
+  color: #154c79;
+  font-family: 'Poppins';
+}
+
+.offeredcourses {
+  position: absolute;
+  top: 1150px;
+  left: 530px;
+  color: #154c79;
+  font-family: 'Poppins';
+}
+
+.undergraduate {
+  position: absolute;
+  top: 1213px;
+  left: 130px;
+  color: #154c79;
+  font-family: 'Poppins';
+}
+
+.border7 {
+  position: absolute;
+  top:1200px;
+  left: 100px;
+  z-index:1;
+}
+
+.BSIT {
+  position: absolute;
+  top:1280px;
+  left: 130px;
+  z-index:1;
+}
+
+.BSIT1 {
+  position: absolute;
+  top:1460px;
+  left: 130px;
+  z-index:1;
+  color: #154c79;
+  font-family: 'Poppins';
+}
+
+.BSIT2 {
+  position: absolute;
+  top:1480px;
+  left: 123px;
+  z-index:1;
+  color: #154c79;
+  font-family: 'Poppins';
+}
+
+.border {
+  position: absolute;
+  top:1250px;
+  left: 100px;
+  z-index:1;
+}
+
+.BSTCM {
+  position: absolute;
+  top:1280px;
+  left: 410px;
+  z-index:1;
+}
+
+.BSTCM1 {
+  position: absolute;
+  top:1460px;
+  left: 365px;
+  z-index:1;
+  color: #154c79;
+  font-family: 'Poppins';
+}
+
+.BSTCM2 {
+  position: absolute;
+  top:1480px;
+  left: 380px;
+  z-index:1;
+  color: #154c79;
+  font-family: 'Poppins';
+}
+
+.BSDS {
+  position: absolute;
+  top:1280px;
+  left: 670px;
+  z-index:1;
+}
+
+.BSDS1 {
+  position: absolute;
+  top:1460px;
+  left: 680px;
+  z-index:1;
+  color: #154c79;
+  font-family: 'Poppins';
+}
+
+.BSDS2 {
+  position: absolute;
+  top:1480px;
+  left: 690px;
+  z-index:1;
+  color: #154c79;
+  font-family: 'Poppins';
+}
+
+.BSCS {
+  position: absolute;
+  top:1280px;
+  left: 930px;
+  z-index:1;
+}
+
+.BSCS1 {
+  position: absolute;
+  top:1460px;
+  left: 935px;
+  z-index:1;
+  color: #154c79;
+  font-family: 'Poppins';
+}
+
+.BSCS2 {
+  position: absolute;
+  top:1480px;
+  left: 930px;
+  z-index:1;
+  color: #154c79;
+  font-family: 'Poppins';
+}
+
+.border3 {
+  position: absolute;
+  top:1550px;
+  left: 100px;
+  z-index:1;
+}
+
+.graduate {
+  position: absolute;
+  top: 1560px;
+  left: 130px;
+  color: #154c79;
+  font-family: 'Poppins';
+}
+
+.border4 {
+  position: absolute;
+  top:1600px;
+  left: 100px;
+  z-index:1;
+}
+
+.MSTCM {
+  position: absolute;
+  top:1630px;
+  left: 380px;
+  z-index:1;
+}
+
+.MSTCM1 {
+  position: absolute;
+  top:1850px;
+  left: 358px;
+  z-index:1;
+  color: #154c79;
+  font-family: 'Poppins';
+}
+
+.MSTCM2 {
+  position: absolute;
+  top:1870px;
+  left: 362px;
+  z-index:1;
+  color: #154c79;
+  font-family: 'Poppins';
+}
+
+.MSIT {
+  position: absolute;
+  top:1630px;
+  left: 650px;
+  z-index:1;
+}
+
+.MSIT1 {
+  position: absolute;
+  top:1850px;
+  left: 720px;
+  z-index:1;
+  color: #154c79;
+  font-family: 'Poppins';
+}
+
+.MSIT2 {
+  position: absolute;
+  top:1870px;
+  left: 665px;
+  z-index:1;
+  color: #154c79;
+  font-family: 'Poppins';
+}
+
+.inquiries {
+  position: absolute;
+  top:1960px;
+  left: 100px;
+  z-index:1;
+  color: #000000;
+  font-family: 'Poppins';
+}
+
+.inquiriescontent {
+  position: absolute;
+  top:2000px;
+  left: 100px;
+  z-index:1;
+  color: #000000;
+  font-family: 'Poppins';
+}
+
+.BLUE {
+  position: absolute;
+  top:200px;
+  left: 20px;
+  z-index:1;
+}
+
+
+.BLUE2 {
+  position: absolute;
+  top:200px;
+  left: 430px;
+  z-index:1;
+}
+
+
+.BLUE3 {
+  position: absolute;
+  top:200px;
+  left: 841px;
+  z-index:1;
+}
+
+.biomass {
+  position: absolute;
+  top:140px;
+  left:50px;
+  z-index:2;
+  color: #FFFFFF;
+  z-index:4;
+  max-width: 348px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.introresearch {
+  position: absolute;
+  top:60px;
+  color:#1e81b0;
+  left: 400px;
+}
+
+.border7 {
+  position: absolute;
+  top:120px;
+  left: 95px;
+}
+
+.indexresearch {
+  position: absolute;
+  top:2200px;
+  color:#1e81b0;
+  left: 160px;
+}
+
+.border5 {
+  position: absolute;
+  top:2180px;
+  left: 95px;
+}
+
+.border6 {
+  position: absolute;
+  top:2260px;
+  left: 95px;
+}
+
+.cbe {
+  position: absolute;
+  top:405px;
+  color: #FFFFFF;
+  left: 100px;
+  z-index:4;
+  max-width: 348px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.development {
+  position: absolute;
+  top:140px;
+  left:455px;
+  z-index:2;
+  color: #FFFFFF;
+  z-index:4;
+  max-width: 348px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.artificial {
+  position: absolute;
+  top:140px;
+  left:865px;
+  color: #FFFFFF;
+  z-index:4;
+  max-width: 348px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+  font-size:15.2px;
+}
+
+.YELLOW {
+  position: absolute;
+  top:900px;
+  left: 20px;
+  z-index:1;
+}
+
+
+.YELLOW2 {
+  position: absolute;
+  top:900px;
+  left: 430px;
+  z-index:1;
+}
+
+
+.YELLOW3 {
+  position: absolute;
+  top:900px;
+  left: 841px;
+  z-index:1;
+}
+
+.power  {
+  position: absolute;
+  top:840px;
+  left:50px;
+  z-index:2;
+  color: #FFFFFF;
+  z-index:4;
+  max-width: 348px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.water  {
+  position: absolute;
+  top:840px;
+  left:455px;
+  z-index:2;
+  color: #FFFFFF;
+  z-index:4;
+  max-width: 348px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.crops  {
+  position: absolute;
+  top:840px;
+  left:870px;
+  z-index:2;
+  color: #FFFFFF;
+  z-index:4;
+  max-width: 348px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.LINK1 {
+  position: absolute;
+  top:680px;
+  left: 137px;
+  z-index:10;
+}
+
+.LINK2 {
+  position: absolute;
+  top:680px;
+  left: 540px;
+  z-index:1;
+}
+
+.LINK3 {
+  position: absolute;
+  top:680px;
+  left: 960px;
+  z-index:6;
+}
+
+.LINK4 {
+  position: absolute;
+  top:1355px;
+  left: 137px;
+  z-index:10;
+}
+
+.LINK5 {
+  position: absolute;
+  top:1355px;
+  left: 540px;
+  z-index:1;
+}
+
+.LINK6 {
+  position: absolute;
+  top:1355px;
+  left: 960px;
+  z-index:6;
+}
+
+.LINK7 {
+  position: absolute;
+  top:2035px;
+  left: 137px;
+  z-index:10;
+}
+
+.LINK8 {
+  position: absolute;
+  top:2035px;
+  left: 540px;
+  z-index:1;
+}
+
+.LINK9 {
+  position: absolute;
+  top:2035px;
+  left: 960px;
+  z-index:6;
+}
+
+.GREEN {
+  position: absolute;
+  top:1580px;
+  left: 20px;
+  z-index:1;
+}
+
+.GREEN2 {
+  position: absolute;
+  top:1580px;
+  left: 430px;
+  z-index:1;
+}
+
+.GREEN3 {
+  position: absolute;
+  top:1580px;
+  left: 841px;
+  z-index:1;
+}
+
+.natural  {
+  position: absolute;
+  top:1520px;
+  left:870px;
+  z-index:2;
+  color: #FFFFFF;
+  z-index:4;
+  max-width: 348px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.inclusive  {
+  position: absolute;
+  top:1520px;
+  left:455px;
+  z-index:2;
+  color: #FFFFFF;
+  z-index:4;
+  max-width: 348px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.plant  {
+  position: absolute;
+  top:1520px;
+  left:50px;
+  z-index:2;
+  color: #FFFFFF;
+  z-index:4;
+  max-width: 348px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.BLUE4 {
+  position: absolute;
+  top:2330px;
+  left: 20px;
+  z-index:1;
+}
+
+.YELLOW4 {
+  position: absolute;
+  top:2330px;
+  left: 430px;
+  z-index:1;
+}
+
+.GREEN4 {
+  position: absolute;
+  top:2330px;
+  left: 841px;
+  z-index:1;
+}
+
+.plant  {
+  position: absolute;
+  top:1520px;
+  left:50px;
+  z-index:2;
+  color: #FFFFFF;
+  z-index:4;
+  max-width: 348px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.oil  {
+  position: absolute;
+  top:2270px;
+  left:43px;
+  z-index:2;
+  color: #FFFFFF;
+  z-index:4;
+  max-width: 348px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.corn  {
+  position: absolute;
+  top:2270px;
+  left:455px;
+  z-index:2;
+  color: #FFFFFF;
+  z-index:4;
+  max-width: 348px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.mahogany  {
+  position: absolute;
+  top:2270px;
+  left:868px;
+  z-index:2;
+  color: #FFFFFF;
+  z-index:4;
+  max-width: 348px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.header  {
+  position: absolute;
+  top:75px;
+  left:1050px;
+  z-index:2;
+  color: #0e4d8d;
+  z-index:4;
+  max-width: 348px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.about  {
+  position: absolute;
+  top:130px;
+  left:30px;
+  z-index:2;
+  color: #444;
+  z-index:4;
+  max-width: 1220px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.BLUEabout2 {
+  position: absolute;
+  top:1500px;
+  z-index:1;
+}
+
+.vision {
+  position: absolute;
+  top:1500px;
+  left:950px;
+  z-index:2;
+  color: #0e4d8d;
+  z-index:4;
+  max-width: 348px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.visioncontent  {
+  position: absolute;
+  top:1570px;
+  left:30px;
+  z-index:2;
+  color: #444;
+  z-index:4;
+  max-width: 1220px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.BLUEabout3 {
+  position: absolute;
+  top:1640px;
+  z-index:1;
+}
+
+.mission {
+  position: absolute;
+  top:1640px;
+  left:950px;
+  z-index:2;
+  color: #0e4d8d;
+  z-index:4;
+  max-width: 348px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.missioncontent  {
+  position: absolute;
+  top:1700px;
+  left:30px;
+  z-index:2;
+  color: #444;
+  z-index:4;
+  max-width: 1220px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.BLUEabout4 {
+  position: absolute;
+  top:1960px;
+  z-index:1;
+}
+
+.ustplogo {
+  position: absolute;
+  top:1960px;
+  left:950px;
+  z-index:2;
+  color: #0e4d8d;
+  z-index:4;
+  max-width: 348px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.aboutlogologo {
+  position: absolute;
+  top:2000px;
+  left:500px;
+  z-index:2;
+  color: #0e4d8d;
+  z-index:4;
+  max-width: 348px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.ustplogocontent  {
+  position: absolute;
+  top:2270px;
+  left:30px;
+  z-index:2;
+  color: #444;
+  z-index:4;
+  max-width: 1220px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}

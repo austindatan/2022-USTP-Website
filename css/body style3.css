@@ -1,0 +1,775 @@
+body {
+	margin: 0;
+	background-image: url('ABOUT.jpg');
+	background-repeat: repeat;
+	background-size: cover;
+	font-family: 'Work Sans', sans-serif;
+	font-weight: 800;
+	z-index:1;
+}
+
+.bannervideo {
+	position: relative;
+	top: -440;
+	left: 6;
+}
+
+.aboutustp {
+  position: relative;
+  top: -443;
+  text-align: center;
+}
+
+.aboutustpcontent {
+  position: absolute;
+  top: -408;
+  left: 65;
+  color: #FFFFFF;
+  font-family: 'Poppins';
+}
+
+body {
+	background-color: #FFFFFF;
+}
+
+.aboutustpparagraph {
+  position: absolute;
+  top: -320;
+  left: 65;
+  color: #000000;
+  font-family: 'Poppins';
+}
+
+.aboutustpparagraph1 {
+  position: absolute;
+  top: -290;
+  left: 65;
+  color: #000000;
+  font-family: 'Poppins';
+}
+
+.aboutustpparagraph2 {
+  position: absolute;
+  top: -260;
+  left: 65;
+  color: #000000;
+  font-family: 'Poppins';
+}
+
+.aboutustpparagraph3 {
+  position: absolute;
+  top: -230;
+  left: 65;
+  color: #000000;
+  font-family: 'Poppins';
+}
+
+.aboutustpparagraph4 {
+  position: absolute;
+  top: -200;
+  left: 65;
+  color: #000000;
+  font-family: 'Poppins';
+}
+
+.aboutustpparagraph5 {
+  position: absolute;
+  top: -170;
+  left: 65;
+  color: #000000;
+  font-family: 'Poppins';
+}
+
+.aboutustpparagraph6 {
+  position: absolute;
+  top: -140;
+  left: 65;
+  color: #000000;
+  font-family: 'Poppins';
+}
+
+.aboutustpparagraph7 {
+  position: absolute;
+  top: -110;
+  left: 65;
+  color: #000000;
+  font-family: 'Poppins';
+}
+
+.aboutustpparagraph8 {
+  position: absolute;
+  top: -80;
+  left: 65;
+  color: #000000;
+  font-family: 'Poppins';
+}
+
+.aboutustpparagraph9 {
+  position: absolute;
+  top: -30;
+  left: 65;
+  color: #000000;
+  font-family: 'Poppins';
+}
+
+.aboutustpparagraph10 {
+  position: absolute;
+  top: 0;
+  left: 65;
+  color: #000000;
+  font-family: 'Poppins';
+}
+
+.aboutustpparagraph11 {
+  position: absolute;
+  top: 30;
+  left: 65;
+  color: #000000;
+  font-family: 'Poppins';
+}
+
+.aboutustpparagraph12 {
+  position: absolute;
+  top: 60;
+  left: 65;
+  color: #000000;
+  font-family: 'Poppins';
+}
+
+.aboutustpparagraph13 {
+  position: absolute;
+  top: 90;
+  left: 65;
+  color: #000000;
+  font-family: 'Poppins';
+}
+
+.aboutustpparagraph14 {
+  position: absolute;
+  top: 120;
+  left: 65;
+  color: #000000;
+  font-family: 'Poppins';
+}
+
+.aboutustpparagraph15 {
+  position: absolute;
+  top: 150;
+  left: 65;
+  color: #000000;
+  font-family: 'Poppins';
+}
+
+.aboutustpparagraph16 {
+  position: absolute;
+  top: 180;
+  left: 65;
+  color: #000000;
+  font-family: 'Poppins';
+}
+
+.aboutustpparagraph17 {
+  position: absolute;
+  top: 210;
+  left: 65;
+  color: #000000;
+  font-family: 'Poppins';
+}
+
+.coursebg {
+  position: relative;
+  top: -600;
+  text-align: center;
+}
+
+.offeredcitc {
+  position: absolute;
+  top: 1100;
+  left: 230;
+  color: #154c79;
+  font-family: 'Poppins';
+}
+
+.offeredcourses {
+  position: absolute;
+  top: 1150;
+  left: 530;
+  color: #154c79;
+  font-family: 'Poppins';
+}
+
+.undergraduate {
+  position: absolute;
+  top: 1213;
+  left: 130;
+  color: #154c79;
+  font-family: 'Poppins';
+}
+
+.border7 {
+  position: absolute;
+  top:1200;
+  left: 100;
+  z-index:1;
+}
+
+.BSIT {
+  position: absolute;
+  top:1280;
+  left: 130;
+  z-index:1;
+}
+
+.BSIT1 {
+  position: absolute;
+  top:1460;
+  left: 130;
+  z-index:1;
+  color: #154c79;
+  font-family: 'Poppins';
+}
+
+.BSIT2 {
+  position: absolute;
+  top:1480;
+  left: 123;
+  z-index:1;
+  color: #154c79;
+  font-family: 'Poppins';
+}
+
+.border {
+  position: absolute;
+  top:1250;
+  left: 100;
+  z-index:1;
+}
+
+.BSTCM {
+  position: absolute;
+  top:1280;
+  left: 410;
+  z-index:1;
+}
+
+.BSTCM1 {
+  position: absolute;
+  top:1460;
+  left: 365	;
+  z-index:1;
+  color: #154c79;
+  font-family: 'Poppins';
+}
+
+.BSTCM2 {
+  position: absolute;
+  top:1480;
+  left: 380;
+  z-index:1;
+  color: #154c79;
+  font-family: 'Poppins';
+}
+
+.BSDS {
+  position: absolute;
+  top:1280;
+  left: 670;
+  z-index:1;
+}
+
+.BSDS1 {
+  position: absolute;
+  top:1460;
+  left: 680;
+  z-index:1;
+  color: #154c79;
+  font-family: 'Poppins';
+}
+
+.BSDS2 {
+  position: absolute;
+  top:1480;
+  left: 690;
+  z-index:1;
+  color: #154c79;
+  font-family: 'Poppins';
+}
+
+.BSCS {
+  position: absolute;
+  top:1280;
+  left: 930;
+  z-index:1;
+}
+
+.BSCS1 {
+  position: absolute;
+  top:1460;
+  left: 935;
+  z-index:1;
+  color: #154c79;
+  font-family: 'Poppins';
+}
+
+.BSCS2 {
+  position: absolute;
+  top:1480;
+  left: 930;
+  z-index:1;
+  color: #154c79;
+  font-family: 'Poppins';
+}
+
+.border3 {
+  position: absolute;
+  top:1550;
+  left: 100;
+  z-index:1;
+}
+
+.graduate {
+  position: absolute;
+  top: 1560;
+  left: 130;
+  color: #154c79;
+  font-family: 'Poppins';
+}
+
+.border4 {
+  position: absolute;
+  top:1600;
+  left: 100;
+  z-index:1;
+}
+
+.MSTCM {
+  position: absolute;
+  top:1630;
+  left: 380;
+  z-index:1;
+}
+
+.MSTCM1 {
+  position: absolute;
+  top:1850;
+  left: 358;
+  z-index:1;
+  color: #154c79;
+  font-family: 'Poppins';
+}
+
+.MSTCM2 {
+  position: absolute;
+  top:1870;
+  left: 362;
+  z-index:1;
+  color: #154c79;
+  font-family: 'Poppins';
+}
+
+.MSIT {
+  position: absolute;
+  top:1630;
+  left: 650;
+  z-index:1;
+}
+
+.MSIT1 {
+  position: absolute;
+  top:1850;
+  left: 720;
+  z-index:1;
+  color: #154c79;
+  font-family: 'Poppins';
+}
+
+.MSIT2 {
+  position: absolute;
+  top:1870;
+  left: 665;
+  z-index:1;
+  color: #154c79;
+  font-family: 'Poppins';
+}
+
+.inquiries {
+  position: absolute;
+  top:1960;
+  left: 100;
+  z-index:1;
+  color: #000000;
+  font-family: 'Poppins';
+}
+
+.inquiriescontent {
+  position: absolute;
+  top:2000;
+  left: 100;
+  z-index:1;
+  color: #000000;
+  font-family: 'Poppins';
+}
+
+.BLUE {
+  position: absolute;
+  top:200;
+  left: 20;
+  z-index:1;
+}
+
+
+.BLUE2 {
+  position: absolute;
+  top:200;
+  left: 430;
+  z-index:1;
+}
+
+
+.BLUE3 {
+  position: absolute;
+  top:200;
+  left: 841;
+  z-index:1;
+}
+
+.biomass {
+  position: absolute;
+  top:140;
+  left:50;
+  z-index:2;
+  color: #FFFFFF;
+  z-index:4;
+  max-width: 348px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.introresearch {
+  position: absolute;
+  top:60;
+  color:#1e81b0;
+  left: 400;
+}
+
+.border7 {
+  position: absolute;
+  top:120;
+  left: 95;
+}
+
+.indexresearch {
+  position: absolute;
+  top:2200;
+  color:#1e81b0;
+  left: 160;
+}
+
+.border5 {
+  position: absolute;
+  top:2180;
+  left: 95;
+}
+
+.border6 {
+  position: absolute;
+  top:2260;
+  left: 95;
+}
+
+.cbe {
+  position: absolute;
+  top:405;
+  color: #FFFFFF;
+  left: 100;
+  z-index:4;
+  max-width: 348px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.development {
+  position: absolute;
+  top:140;
+  left:455;
+  z-index:2;
+  color: #FFFFFF;
+  z-index:4;
+  max-width: 348px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.artificial {
+  position: absolute;
+  top:140;
+  left:865;
+  color: #FFFFFF;
+  z-index:4;
+  max-width: 348px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+  font-size:15.2px;
+}
+
+.YELLOW {
+  position: absolute;
+  top:900;
+  left: 20;
+  z-index:1;
+}
+
+
+.YELLOW2 {
+  position: absolute;
+  top:900;
+  left: 430;
+  z-index:1;
+}
+
+
+.YELLOW3 {
+  position: absolute;
+  top:900;
+  left: 841;
+  z-index:1;
+}
+
+.power  {
+  position: absolute;
+  top:840;
+  left:50;
+  z-index:2;
+  color: #FFFFFF;
+  z-index:4;
+  max-width: 348px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.water  {
+  position: absolute;
+  top:840;
+  left:455;
+  z-index:2;
+  color: #FFFFFF;
+  z-index:4;
+  max-width: 348px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.crops  {
+  position: absolute;
+  top:840;
+  left:870;
+  z-index:2;
+  color: #FFFFFF;
+  z-index:4;
+  max-width: 348px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.LINK1 {
+  position: absolute;
+  top:680;
+  left: 137;
+  z-index:10;
+}
+
+.LINK2 {
+  position: absolute;
+  top:680;
+  left: 540;
+  z-index:1;
+}
+
+.LINK3 {
+  position: absolute;
+  top:680;
+  left: 960;
+  z-index:6;
+}
+
+.LINK4 {
+  position: absolute;
+  top:1355;
+  left: 137;
+  z-index:10;
+}
+
+.LINK5 {
+  position: absolute;
+  top:1355;
+  left: 540;
+  z-index:1;
+}
+
+.LINK6 {
+  position: absolute;
+  top:1355;
+  left: 960;
+  z-index:6;
+}
+
+.LINK7 {
+  position: absolute;
+  top:2035;
+  left: 137;
+  z-index:10;
+}
+
+.LINK8 {
+  position: absolute;
+  top:2035;
+  left: 540;
+  z-index:1;
+}
+
+.LINK9 {
+  position: absolute;
+  top:2035;
+  left: 960;
+  z-index:6;
+}
+
+.GREEN {
+  position: absolute;
+  top:1580;
+  left: 20;
+  z-index:1;
+}
+
+.GREEN2 {
+  position: absolute;
+  top:1580;
+  left: 430;
+  z-index:1;
+}
+
+.GREEN3 {
+  position: absolute;
+  top:1580;
+  left: 841;
+  z-index:1;
+}
+
+.natural  {
+  position: absolute;
+  top:1520;
+  left:870;
+  z-index:2;
+  color: #FFFFFF;
+  z-index:4;
+  max-width: 348px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.inclusive  {
+  position: absolute;
+  top:1520;
+  left:455;
+  z-index:2;
+  color: #FFFFFF;
+  z-index:4;
+  max-width: 348px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.plant  {
+  position: absolute;
+  top:1520;
+  left:50;
+  z-index:2;
+  color: #FFFFFF;
+  z-index:4;
+  max-width: 348px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.BLUE4 {
+  position: absolute;
+  top:2330;
+  left: 20;
+  z-index:1;
+}
+
+.YELLOW4 {
+  position: absolute;
+  top:2330;
+  left: 430;
+  z-index:1;
+}
+
+.GREEN4 {
+  position: absolute;
+  top:2330;
+  left: 841;
+  z-index:1;
+}
+
+.plant  {
+  position: absolute;
+  top:1520;
+  left:50;
+  z-index:2;
+  color: #FFFFFF;
+  z-index:4;
+  max-width: 348px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.oil  {
+  position: absolute;
+  top:2270;
+  left:43;
+  z-index:2;
+  color: #FFFFFF;
+  z-index:4;
+  max-width: 348px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.corn  {
+  position: absolute;
+  top:2270;
+  left:455;
+  z-index:2;
+  color: #FFFFFF;
+  z-index:4;
+  max-width: 348px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.mahogany  {
+  position: absolute;
+  top:2270;
+  left:868;
+  z-index:2;
+  color: #FFFFFF;
+  z-index:4;
+  max-width: 348px;
+  min-width: 100px;
+  text-align: justify;
+  text-justify: inter-word;
+}

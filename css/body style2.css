@@ -1,0 +1,276 @@
+body {
+	margin: 0;
+	background-image: url('BLUE bg.jpg');
+	background-repeat: repeat;
+	background-size: cover;
+	font-family: 'Work Sans', sans-serif;
+	font-weight: 800;
+	z-index:1;
+}
+
+.intronews {
+  position: absolute;
+  top:80px;
+  left:380px;
+  color:#FFFFFF;
+  left: 380;
+}
+
+.border {
+  position: absolute;
+  top:135px;
+  left: 105px;
+}
+
+.FRAME1{
+  position: absolute;
+  top:130px;
+  left:-5px;
+  z-index:1;
+  filter: drop-shadow(2px 2px 5px black);
+}
+
+.lycans {
+  position: absolute;
+  top:155px;
+  left:21px;
+  z-index:2;
+  color: #3f3f3f;
+  z-index:4;
+  max-width: 270px;
+  min-width: 70px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.FRAME2{
+  position: absolute;
+  top:131px;
+  left:310px;
+  z-index:1;
+  filter: drop-shadow(2px 2px 5px black);
+}
+
+.sumsters {
+  position: absolute;
+  top:155px;
+  left:335px;
+  z-index:2;
+  color: #3f3f3f;
+  z-index:4;
+  max-width: 280px;
+  min-width: 70px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.FRAME3{
+  position: absolute;
+  top:131px;
+  left:625px;
+  z-index:1;
+  filter: drop-shadow(2px 2px 5px black);
+}
+
+.FRAME4{
+  position: absolute;
+  top:120px;
+  left:940px;
+  z-index:1;
+  filter: drop-shadow(2px 2px 5px black);
+}
+
+.usg {
+  position: absolute;
+  top:155px;
+  left:650px;
+  z-index:2;
+  color: #3f3f3f;
+  z-index:4;
+  max-width: 280px;
+  min-width: 70px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.vrkan {
+  position: absolute;
+  top:155px;
+  left:965px;
+  z-index:2;
+  color: #3f3f3f;
+  z-index:4;
+  max-width: 280px;
+  min-width: 70px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.FRAME5{
+  position: absolute;
+  top:950px;
+  left:-5px;
+  z-index:1;
+  filter: drop-shadow(2px 2px 5px black);
+}
+
+.skolar {
+  position: absolute;
+  top:970px;
+  left:23px;
+  z-index:2;
+  color: #3f3f3f;
+  z-index:4;
+  max-width: 270px;
+  min-width: 70px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.FRAME6{
+  position: absolute;
+  top:780px;
+  left:310px;
+  z-index:1;
+  filter: drop-shadow(2px 2px 5px black);
+}
+
+.ablaze {
+  position: absolute;
+  top:810px;
+  left:335px;
+  z-index:2;
+  color: #3f3f3f;
+  z-index:4;
+  max-width: 280px;
+  min-width: 70px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.FRAME7{
+  position: absolute;
+  top:1230px;
+  left:940px;
+  z-index:1;
+  filter: drop-shadow(2px 2px 5px black);
+}
+
+.wow {
+  position: absolute;
+  top:1250px;
+  left:965px;
+  z-index:2;
+  color: #3f3f3f;
+  z-index:4;
+  max-width: 280px;
+  min-width: 70px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.midterms {
+  position: absolute;
+  top:740px;
+  left:650px;
+  z-index:2;
+  color: #3f3f3f;
+  z-index:4;
+  max-width: 280px;
+  min-width: 70px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.FRAME8{
+  position: absolute;
+  top:720px;
+  left:625px;
+  z-index:1;
+  filter: drop-shadow(2px 2px 5px black);
+}
+
+.grateachude {
+  position: absolute;
+  top:1420px;
+  left:650px;
+  z-index:2;
+  color: #3f3f3f;
+  z-index:4;
+  max-width: 280px;
+  min-width: 70px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.FRAME9{
+  position: absolute;
+  top:1400px;
+  left:625px;
+  z-index:1;
+  filter: drop-shadow(2px 2px 5px black);
+}
+
+.FRAME10{
+  position: absolute;
+  top:1590px;
+  left:-5px;
+  z-index:1;
+  filter: drop-shadow(2px 2px 5px black);
+}
+
+.youmatter {
+  position: absolute;
+  top:1610px;
+  left:20px;
+  z-index:2;
+  color: #3f3f3f;
+  z-index:4;
+  max-width: 270px;
+  min-width: 70px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.FRAME11{
+  position: absolute;
+  top:1605px;
+  left:310px;
+  z-index:1;
+  filter: drop-shadow(2px 2px 5px black);
+}
+
+.xmas {
+  position: absolute;
+  top:1620px;
+  left:335px;
+  z-index:2;
+  color: #3f3f3f;
+  z-index:4;
+  max-width: 280px;
+  min-width: 70px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.FRAME12{
+  position: absolute;
+  top:1850px;
+  left:940px;
+  z-index:1;
+  filter: drop-shadow(2px 2px 5px black);
+}
+
+.corner {
+  position: absolute;
+  top:1858px;
+  left:980px;
+  z-index:2;
+  color: #3f3f3f;
+  z-index:4;
+  max-width: 280px;
+  min-width: 70px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
